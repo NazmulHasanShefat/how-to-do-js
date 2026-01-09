@@ -12,6 +12,7 @@ body {
     font-family: "Inter", sans-serif;
 }
 
+/* ================================================= header navigation =========================================== */
 header {
     width: 100%;
     height: auto;
@@ -142,4 +143,30 @@ header {
     .top_navigation .topnav_menus {
         max-width: 100%;
     }
+}
+
+/* ============================================== main content =================================================== */
+.content_divition{
+    width: 100%;
+    height: auto;
+    position: relative;
+    .side_nav_wraper{
+        width: 250px;
+        height: 100vh;
+        background-color: gray;
+        position: absolute;
+    }
+    .main_content{
+        max-width: 1300px;
+        height: 100vh;
+        background-color: pink;
+        .main_conainer{
+            max-width: 800px;
+            margin: 0 0 0 auto;
+        }
+    }
+}
+
+@media screen and (max-width:968px) {
+    
 }
