@@ -1,0 +1,75 @@
+@import url("./utils.css");
+@import url("./variables.css");
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    font-family: "Inter", sans-serif;
+}
+
+header {
+    width: 100%;
+    height: auto;
+}
+
+.top_navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+
+    .topnav_menus {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        list-style: none;
+        justify-content: center;
+
+        .navItem {
+            .top_nav_links {
+                padding: 4px 0;
+                position: relative;
+                transition: all .2s ease-in-out;
+                font-weight: 600;
+                color: var(--TextColor);
+
+                &::before {
+                    position: absolute;
+                    content: "";
+                    width: 0;
+                    height: 2px;
+                    background-color: rgb(255, 217, 0);
+                    bottom: 0;
+                    left: 0;
+                    transition: all .2s ease-in-out;
+                }
+
+                &:hover {
+                    color: var(--primaryTextHover);
+                }
+
+                &:hover::before {
+                    width: 100%;
+                    color: rgb(218, 149, 0);
+                }
+            }
+        }
+
+        .search_icon {
+            background-color: rgba(199, 199, 199, 0.11);
+            padding: 4px 8px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all .2s ease-in-out;
+            font-weight: 600;
+            color: var(--TextColor);
+            &:hover{
+                background-color: rgba(199, 199, 199, 0.253);
+            }
+        }
+    }
+}
