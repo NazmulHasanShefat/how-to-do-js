@@ -1,5 +1,6 @@
 @import url("./variables.css");
-.dropShadow{
+
+.dropShadow {
     position: fixed;
     left: 0;
     top: 0;
@@ -8,7 +9,8 @@
     height: 100%;
     z-index: 1;
 }
-.searchbar{
+
+.searchbar {
     max-width: 600px;
     min-height: 500px;
     position: fixed;
@@ -19,7 +21,8 @@
     transform: translate(-50%);
     background-color: #fff;
     z-index: 2;
-    #main_search{
+
+    #main_search {
         width: 100%;
         border: 1px solid rgba(128, 128, 128, 0.486);
         outline: none;
@@ -28,45 +31,53 @@
         padding: 12px 16px;
         color: var(--TextColor);
         margin-top: 15px;
-        &:focus{
+
+        &:focus {
             border: 1px solid var(--primaryTextHover);
         }
     }
-    .search_history{
+
+    .search_history {
         display: flex;
         padding: 20px 0 0 0;
         gap: 15px;
-        #history_icon{
+
+        #history_icon {
             margin-top: 3px;
             font-size: 1.2rem;
             color: rgb(175, 175, 175);
         }
-        .all_historys_item{
+
+        .all_historys_item {
             display: flex;
             flex-wrap: wrap;
             column-gap: 15px;
             row-gap: 8px;
-            .historyItem{
+
+            .historyItem {
                 font-size: .8rem;
                 background-color: rgb(235, 235, 235);
                 padding: 5px 16px;
                 border-radius: 10px;
                 color: #000000;
                 cursor: pointer;
-                &:hover{
+
+                &:hover {
                     background-color: var(--primaryTextHover);
                     color: #fff;
                 }
             }
         }
     }
-    .search_results{
+
+    .search_results {
         width: 100%;
         /* background-color: rebeccapurple; */
         height: 300px;
         overflow: auto;
         margin-top: 20px;
-        .search_results_item{
+
+        .search_results_item {
             width: 100%;
             padding: 8px 16px;
             background-color: #e6e6e6;
@@ -76,12 +87,21 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            &:hover{
+
+            &:hover {
                 background-color: var(--primaryTextHover);
                 color: #fff;
-            }&:hover svg{
+            }
+
+            &:hover svg {
                 fill: #FFF;
             }
         }
+    }
+}
+
+@media screen and (max-width:815px) {
+    .searchbar {
+        width: 98%;
     }
 }
